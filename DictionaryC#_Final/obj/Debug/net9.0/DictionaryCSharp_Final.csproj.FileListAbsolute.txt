@@ -1,0 +1,14 @@
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\bin\Debug\net9.0\DictionaryCSharp_Final.exe
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\bin\Debug\net9.0\DictionaryCSharp_Final.deps.json
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\bin\Debug\net9.0\DictionaryCSharp_Final.runtimeconfig.json
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\bin\Debug\net9.0\DictionaryCSharp_Final.dll
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\bin\Debug\net9.0\DictionaryCSharp_Final.pdb
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\DictionaryCSharp_Final.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\DictionaryCSharp_Final.AssemblyInfoInputs.cache
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\DictionaryCSharp_Final.AssemblyInfo.cs
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\DictionaryCSharp_Final.csproj.CoreCompileInputs.cache
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\DictionaryCSharp_Final.dll
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\refint\DictionaryCSharp_Final.dll
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\DictionaryCSharp_Final.pdb
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\DictionaryCSharp_Final.genruntimeconfig.cache
+C:\Users\denis\source\repos\DictionaryC#_Final\DictionaryC#_Final\obj\Debug\net9.0\ref\DictionaryCSharp_Final.dll

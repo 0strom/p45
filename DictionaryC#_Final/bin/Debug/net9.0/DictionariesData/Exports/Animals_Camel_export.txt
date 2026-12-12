@@ -1,0 +1,4 @@
+﻿Dictionary: Animals
+Word: Camel
+Translations:
+  1. Верблюд
